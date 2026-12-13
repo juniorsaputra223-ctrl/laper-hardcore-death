@@ -1,0 +1,39 @@
+name: ApexHardcore
+version: 1.0.0
+main: id.apex.hardcore.ApexHardcore
+api-version: '1.20'
+description: Sistem Kematian Sinematik Jiwa Terangkat & Dimensi Kehampaan Apex
+author: by dzua
+commands:
+  apexhardcore:
+    description: Command utama ApexHardcore
+    usage: /apexhardcore <reload|test|return|stats>
+    aliases: [ahc, apex]
+    permission: apexhardcore.admin
+  setspawn:
+    description: Set lokasi spawn saat bangkit dari kehampaan
+    usage: /setspawn
+    permission: apexhardcore.admin
+  setspawndead:
+    description: Alias setspawn
+    usage: /setspawndead
+    permission: apexhardcore.admin
+  setlife:
+    description: Hidupkan kembali pemain dari kehampaan secara instan
+    usage: /setlife <player>
+  deaths:
+    description: Lihat jumlah kematian
+    usage: /deaths [player]
+permissions:
+  apexhardcore.admin:
+    description: Akses penuh admin ApexHardcore
+    default: op
+  apexhardcore.bypass:
+    description: Bypass pembatasan di kehampaan
+    default: false
+  faint.admin:
+    description: Alias permission admin
+    default: op
+  faint.bypass:
+    description: Alias permission bypass
+    default: false

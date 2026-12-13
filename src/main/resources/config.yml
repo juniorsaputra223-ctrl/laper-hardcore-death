@@ -1,0 +1,109 @@
+# ============================================
+#        ApexHardcore Configuration
+#   Plugin Hardcore mirip Laper Hardcore
+# ============================================
+
+# Nama dunia limbo (kehampaan) - dibuat otomatis oleh plugin
+limbo-world-name: "kehampaan"
+
+# Waktu tunggu di kehampaan sebelum respawn (dalam detik)
+respawn-delay: 1800
+
+# Audio sinematik dari resource pack ApexHardcore-Death-Rebirth-ResourcePack.zip
+cinematic-audio:
+  enabled: true
+  sound: "apexhardcore:death_theme"
+  volume: 1.0
+
+# Pose badan saat pingsan di tanah (SLEEPING / SWIMMING)
+faint-pose: SLEEPING
+
+# Pengaturan lokasi kebangkitan acak (RTP) persis FaintSystem
+revive:
+  world: ""          # kosong = world utama tempat bermain
+  min-radius: 200    # radius minimal dari spawn (blok)
+  max-radius: 3000   # radius maksimal dari spawn (blok)
+
+# Spawn point custom setelah bangkit dari kehampaan (opsional, jika ingin tetap di titik tertentu)
+use-custom-spawn: false
+custom-spawn:
+  world: "world"
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+
+# Penalti saat mati
+penalties:
+  # Jatuhkan isi inventory di lokasi kematian
+  drop-inventory: true
+  # Hilangkan level & exp
+  clear-exp: true
+  # Tambah waktu tunggu per kematian (detik tambahan per death)
+  extra-delay-per-death: 0
+  # Maksimal batas waktu tunggu (detik)
+  max-delay: 1800
+
+# Efek saat di dunia kehampaan
+limbo-effects:
+  # Partikel melayang di sekitar arwah
+  particles: true
+  particle-type: "END_ROD"
+  # Suara goa kehampaan
+  sounds: true
+  ambient-sound: "AMBIENT_CAVE"
+  # Efek kebutaan saat pertama kali masuk (dalam tick)
+  blindness-duration: 40
+
+# Command yang tetap boleh digunakan oleh arwah di kehampaan
+allowed-commands:
+  - msg
+  - tell
+  - w
+  - r
+  - reply
+  - me
+
+# Pesan-pesan & Tampilan Layar (Support color codes &)
+# Menggunakan font ꜱᴍᴀʟʟ ᴄᴀᴘꜱ Unicode + warna-warni gradient
+messages:
+  # Layar saat mati (Overworld)
+  death-title: "&c&lDEATH"
+  death-subtitle: "&fBangkit dalam &e30 menit"
+
+  # Hologram di lokasi tanah saat jiwa terangkat (Overworld)
+  soul-lift-title: "&3✦ &b&lᴊɪᴡᴀ &e&lᴛᴇʀᴀɴɢᴋᴀᴛ &3✦"
+
+  # Action bar saat jiwa terangkat melayang (Overworld)
+  soul-lift-actionbar: "&3✦ &b&lᴊɪᴡᴀ &e&lᴛᴇʀᴀɴɢᴋᴀᴛ &3✦ &8(&f%percent%%&8)"
+
+  # BossBar saat berada di dunia Kehampaan
+  bossbar-title: "&5✦ &d&lᴋᴇʙᴀɴɢᴋɪᴛᴀɴ &5⟨ &e%time% &5⟩"
+
+  # Title & Action bar saat berada di dunia Kehampaan
+  limbo-title: "&c&lDEATH"
+  limbo-subtitle: "&fBangkit dalam &e%time%"
+  # Durasi teks KEHAMPAAN muncul di layar (dalam detik, setelah 10 detik teks hilang)
+  limbo-title-duration: 10
+
+  # Floating nametag arwah di atas kepala saat di kehampaan
+  arwah-tag: "&d♡ &bᴀʀᴡᴀʜ &e%time%"
+
+  limbo-actionbar: "&5✦ &fᴋᴇᴍʙᴀʟɪ ᴅᴀʟᴀᴍ &e%time% &fᴅᴇᴛɪᴋ &5✦"
+
+  # Pesan chat saat masuk ke kehampaan
+  welcome-limbo: "&3✦ &b&lꜱᴇʟᴀᴍᴀᴛ ᴅᴀᴛᴀɴɢ &d&lᴅɪ ᴇɴᴅʟᴇꜱꜱ ᴠᴏɪᴅ &3✦"
+  death-count: "&7ᴋᴇᴍᴀᴛɪᴀɴ ᴋᴇ-&c%count% &8• &7ᴡᴀᴋᴛᴜ ᴛᴜɴɢɢᴜ &e%time%"
+  whisper-warning: "&8ᴄʜᴀᴛ ᴅɪ ꜱɪɴɪ ʜᴀɴʏᴀ ᴛᴇʀᴅᴇɴɢᴀʀ ᴏʟᴇʜ ꜱᴇꜱᴀᴍᴀ ᴀʀᴡᴀʜ."
+
+  # Title saat bangkit kembali ke dunia (Sinematik FaintSystem)
+  revive-title: "&b&lB A N G K I T"
+  revive-subtitle: "&eSelamat datang kembali"
+  revive-actionbar: "&3✦ &b&lKEMBALI KE DUNIA &3✦"
+
+  # Pesan chat setelah bangkit
+  respawn-message: "&a✦ &2&lᴋᴀᴍᴜ ᴛᴇʟᴀʜ ᴋᴇᴍʙᴀʟɪ &fᴅᴀʀɪ &d&lᴋᴇʜᴀᴍᴘᴀᴀɴ&a! ✦"
+
+  # Broadcast kematian ke semua pemain
+  death-broadcast: "&4☠ &7%player% &cᴛᴇᴡᴀꜱ. &5ᴊɪᴡᴀɴʏᴀ ᴅɪᴛᴀʀɪᴋ ᴋᴇ &dᴋᴇʜᴀᴍᴘᴀᴀɴ&5..."
